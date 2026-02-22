@@ -83,10 +83,8 @@ Place your crash-data CSV inside the `data/` directory (default name: `Scraped d
 
 `Date`, `Coordinates`, `Country`, `Phase`, `Narrative`, `Fatalities / Occupants`, `Year of manufacture`, `Total airframe hrs`, `Cycles`, `Type`, `Engine model`, `Aircraft damage`, etc.
 
-## Team
+## Data Source
 
-- **Dhruv Garg**
-- **Bhavya**
-- **Mitali Joshi**
+The dataset was collected by scraping the [Aviation Safety Network (ASN)](https://aviation-safety.net/), a comprehensive database of aviation accidents and incidents worldwide.
 
 > CSE3 — Big Data Analytics End-Semester Project
